@@ -1,0 +1,43 @@
+{
+    "model": "XGBoost",
+    "features": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "tld_length",
+        "is_domain_ip",
+        "is_https",
+        "subdomain_count",
+        "letter_count",
+        "digit_count",
+        "special_count",
+        "letter_ratio",
+        "digit_ratio",
+        "special_ratio",
+        "dot_count",
+        "hyphen_count",
+        "underscore_count",
+        "at_count",
+        "equals_count",
+        "question_count",
+        "ampersand_count",
+        "slash_count",
+        "percent_count",
+        "encoded_char_count",
+        "suspicious_word_count",
+        "has_punycode"
+    ],
+    "labels": {
+        "0": "Legitimate",
+        "1": "Phishing"
+    },
+    "test_metrics": {
+        "accuracy": 0.9959177827114517,
+        "precision": 0.9981788749494132,
+        "recall": 0.9903633808472194,
+        "f1_score": 0.9942557694245692,
+        "false_positive_rate": 0.001002004008016032,
+        "model": "XGBoost"
+    }
+}
