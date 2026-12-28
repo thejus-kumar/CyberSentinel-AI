@@ -65,7 +65,9 @@ def analyze_threat(url):
     report["historical_correlation"] = correlate_threat(
         ml_result["url"]
     )
-    report["risk_assessment"] = assess_risk(report)
+    report["risk_assessment"] = assess_risk(
+        report
+    )
     report["investigation_id"] = save_investigation(
         report
     )

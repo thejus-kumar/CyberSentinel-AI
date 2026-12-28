@@ -12,3 +12,9 @@ models/*.joblib
 models/v1/
 
 models/v1/
+
+reports/exports/
+
+*.db-wal
+*.db-shm
+*.db-journal
