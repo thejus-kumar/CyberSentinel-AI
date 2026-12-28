@@ -9,3 +9,6 @@ models/*.joblib
 *.db
 .vscode/
 .pytest_cache/
+models/v1/
+
+models/v1/
