@@ -78,7 +78,7 @@ with st.sidebar:
 
     st.divider()
 
-    
+
     st.subheader("System Status")
 
     if check_ollama():

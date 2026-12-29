@@ -59,7 +59,7 @@ def render_report(result):
         f"Reporting: {report['report_generation_method']}"
     )
 
-    
+
     verification_status = report.get(
         "verification_status",
         "PENDING_ANALYST_REVIEW"

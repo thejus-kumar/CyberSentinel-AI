@@ -38,7 +38,7 @@ class InvestigationService:
         report["risk_assessments"] = (
             calculate_agent_risk(investigation)
         )
-        
+
         investigation_id = (
             self.memory.save_investigation(
                 complaint,
